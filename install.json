@@ -1,0 +1,8 @@
+{
+    "name": "OxaPay Crypto Payment Gateway",
+    "code": "oxapay",
+    "license": "GPL",
+    "version": "1.0.0",
+    "author": "OxaPay",
+    "link": "https://oxapay.com/"
+}
